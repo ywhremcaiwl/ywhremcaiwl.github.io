@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杭州欧美大屏操_杭州欧美大屏操舞团_欧美大屏操演出培训</title>
+<meta name="description" content="杭州欧美大屏操舞团专注欧美大屏操演出、培训与商业活动，提供团队编排、企业团建、城市快闪与舞者招募，服务杭州及周边地区。">
+<meta name="keywords" content="杭州欧美大屏操,欧美大屏操舞团,欧美大屏操演出,欧美大屏操培训">
+<meta property="og:title" content="杭州欧美大屏操_杭州欧美大屏操舞团_欧美大屏操演出培训">
+<meta property="og:description" content="杭州欧美大屏操舞团提供欧美大屏操演出、培训、企业团建与演出编排，招募舞者与商业合作。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a6e'/%3E%3Cpath d='M14 42h36M18 26h28' stroke='%23ffb347' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#101828;
+  --ink-2:#2b3a55;
+  --muted:#5a6b86;
+  --brand:#1f3a6e;
+  --brand-2:#2f5aa8;
+  --accent:#ff7a2f;
+  --accent-2:#ffb444;
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --line:#dde5f2;
+  --shadow:0 10px 30px rgba(16,24,40,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.01em;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#ffd79a;font-size:.85rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(31,58,110,.28);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--brand);
+  background:#fff;align-items:center;gap:.4rem;
+}
+.nav-toggle .bars{width:16px;height:2px;background:var(--brand);position:relative;display:inline-block}
+.nav-toggle .bars::before,.nav-toggle .bars::after{
+  content:"";position:absolute;left:0;width:16px;height:2px;background:var(--brand);
+}
+.nav-toggle .bars::before{top:-5px}
+.nav-toggle .bars::after{top:5px}
+.main-nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e9f0ff;color:var(--brand)}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.68rem 1.15rem;border-radius:999px;font-weight:700;font-size:.93rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  border:1px solid transparent;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#43210a;box-shadow:0 8px 20px rgba(255,122,47,.3)}
+.btn-primary:hover{box-shadow:0 12px 26px rgba(255,122,47,.42);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--brand)}
+.btn-ghost:hover{background:#eef4ff;border-color:#c7d8f7}
+.btn-dark{background:var(--brand);color:#fff}
+.btn-dark:hover{background:#162c54}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 78% -10%,#2b4c86 0%,#1a2f57 45%,#111d36 100%);
+  color:#eaf1ff;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;
+  height:70%;background:radial-gradient(circle,rgba(255,122,47,.35),transparent 62%);
+  filter:blur(10px);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  text-transform:uppercase;color:#ffd08a;background:rgba(255,255,255,.1);
+  padding:.35rem .85rem;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+  margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.15rem);color:#fff;letter-spacing:.01em}
+.hero h1 .hl{color:#ffc267}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#c3d3ee;max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14)}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.55rem;color:#ffc267;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#a9bddc}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.36);border:1px solid rgba(255,255,255,.16)}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-visual figcaption{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(12,22,42,.78);backdrop-filter:blur(6px);
+  color:#ffe3bd;font-size:.8rem;padding:.4rem .75rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.14);
+}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.6rem,5.5vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,3vw,2.1rem);color:var(--brand);margin-top:.3rem}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:#c7d8f7;background:#f2f7ff}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(31,58,110,.24)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d9f5}
+.card figure{margin:0;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.08rem;color:var(--brand);margin-bottom:.4rem}
+.card-body p{font-size:.93rem;color:var(--muted);margin-bottom:.85rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:#8a4b12;
+  background:#fff2e3;border:1px solid #ffd9b5;border-radius:999px;padding:.16rem .65rem;margin-bottom:.55rem;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.card-meta .time{font-size:.8rem;color:#8494ad}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.83rem;color:var(--muted);
+  border-radius:999px;padding:.3rem .6rem;transition:background .18s,color .18s;
+}
+.icon-btn:hover{background:#eef4ff;color:var(--brand)}
+.icon-btn[aria-pressed="true"]{color:#d9480f;background:#fff1e6}
+.icon-btn.liked[aria-pressed="true"]{color:#e03131;background:#ffe9e9}
+.icon-btn svg{width:15px;height:15px;fill:currentColor}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand)}
+.split p{color:var(--muted)}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+}
+
+/* Timeline / steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:2rem;font-weight:900;color:#dbe6fa;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{font-size:1.02rem;color:var(--brand)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* Quote */
+.quote-block{
+  background:linear-gradient(135deg,#1d345f,#27477c);color:#e8f0ff;
+  border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);position:relative;overflow:hidden;
+}
+.quote-block::before{content:"“";position:absolute;top:-2.2rem;left:1rem;font-size:9rem;color:rgba(255,255,255,.09)}
+.quote-block blockquote{margin:0;font-size:clamp(1.02rem,1.9vw,1.22rem);line-height:1.85}
+.quote-block cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:#ffc267}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#c7d8f7;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.95rem 3rem .95rem 1.1rem;
+  font-weight:700;color:var(--brand);position:relative;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.35rem;color:var(--accent);transition:transform .25s;
+}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--muted);font-size:.93rem}
+
+/* Signup / contact */
+.contact-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.4rem,4vw,2.2rem);
+  box-shadow:var(--shadow);display:grid;gap:1rem;
+}
+.field{display:grid;gap:.4rem}
+.field label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  width:100%;padding:.72rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fbfdff;color:var(--ink);font:inherit;font-size:.94rem;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,90,168,.14);
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-note{font-size:.82rem;color:var(--muted)}
+.form-msg{
+  display:none;padding:.7rem .9rem;border-radius:12px;font-size:.9rem;
+  background:#e9f7ef;color:#14623a;border:1px solid #b9e6cc;
+}
+.form-msg.show{display:block}
+
+/* Footer */
+.site-footer{background:#12203b;color:#b9c8e2;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c8e2;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#ffc267}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa3c4;
+}
+
+/* Toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12203b;color:#fff;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.89rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(31,58,110,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .hero-visual img{aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:60vh;overflow:auto}
+  .main-nav ul{flex-direction:column;padding:.5rem 1rem 1rem;gap:.1rem}
+  .main-nav a{padding:.7rem .6rem}
+  .header-actions .btn span.label{display:none}
+  .form-row{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .wrap{width:min(100% - 1.4rem,var(--maxw))}
+  .hero-cta .btn{width:100%}
+  .hero-stats strong{font-size:1.32rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="杭州欧美大屏操首页">
+      <span class="mark" aria-hidden="true">大屏</span>
+      <span>杭州欧美大屏操</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      <span class="bars" aria-hidden="true"></span>
+      <span>导航</span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#programs">演出项目</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-primary" id="shareTop" type="button">分享<span class="label">演出</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">杭州本地 · 欧美大屏操</span>
+        <h1 id="heroTitle">让屏幕亮起来，<br>让身体<span class="hl">跟着节拍对齐</span></h1>
+        <p class="hero-lead">杭州欧美大屏操舞团是一支以欧美大屏操演出编排为核心的职业团队，长期服务于品牌发布会、企业团建、商圈快闪与城市文旅活动。我们把力量感、整齐度与镜头语言放在同一条节奏线上，让每一块屏幕、每一位舞者与每一位观众，都处在同一个节拍里。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#join">预约演出与培训</a>
+          <a class="btn btn-ghost" href="#programs">查看演出项目</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>杭州本地演出场次</span></div>
+          <div><strong>46</strong><span>签约舞者与教练</span></div>
+          <div><strong>12</strong><span>合作商圈与场馆</span></div>
+          <div><strong>9年</strong><span>团队编排与培训经验</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1520874596828-0f1d1d24d1e6?auto=format&fit=crop&w=1200&q=70" alt="杭州欧美大屏操舞团在商圈大屏前进行同步演出排练" width="1200" height="900" loading="eager">
+          <figcaption>排练现场 · 杭州欧美大屏操</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap split reveal">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=70" alt="杭州欧美大屏操教练团队在排练厅进行节奏训练与队形校准" width="1200" height="960" loading="lazy">
+      </figure>
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;">ABOUT</span>
+        <h2 id="aboutTitle">什么是欧美大屏操，我们在杭州怎么做</h2>
+        <p>欧美大屏操源于海外大型场馆与音乐现场的群体律动表现形式：动作幅度清晰、节拍落点明确、队形变化与屏幕画面高度联动。它既属于舞台表演，也属于大众健身，更是一种可以被镜头完整读懂的视觉语言。杭州欧美大屏操舞团把这一套语言拆解成可训练、可复制、可拍摄的动作模块。</p>
+        <p>我们面向杭州的商圈、体育馆、会展中心与品牌活动，提供从动作设计、音乐剪辑、队形编排到现场执行的一站式服务。团队坚持“先对齐，再出彩”的原则：舞者动作整齐、节奏稳定、表情松弛，镜头才愿意长时间停留。</p>
+        <ul class="checklist">
+          <li>动作模板化：每个组合都能在有限排练时间内稳定复现</li>
+          <li>节奏可视化：节拍标记与屏幕画面严格对应，避免现场错拍</li>
+          <li>镜头友好：面向正面、斜侧与俯拍三种机位预排走位</li>
+          <li>体能友好：分级强度设计，可适配不同年龄与基础的参与者</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Programs with filter ===== -->
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">PROGRAMS</span>
+        <h2 id="programsTitle">杭州欧美大屏操演出与培训项目</h2>
+        <p>以下项目按场景分类，点击标签可筛选。所有项目均由杭州欧美大屏操团队独立编排，支持场地勘察后定制动作与时长。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="演出项目筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="stage" aria-pressed="false">舞台演出</button>
+        <button class="chip" type="button" data-filter="corp" aria-pressed="false">企业团建</button>
+        <button class="chip" type="button" data-filter="city" aria-pressed="false">城市快闪</button>
+        <button class="chip" type="button" data-filter="train" aria-pressed="false">培训教学</button>
+      </div>
+
+      <div class="grid grid-3" id="programGrid">
+        <article class="card reveal" data-cat="stage">
+          <figure><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=900&q=70" alt="杭州欧美大屏操舞团在城市音乐节舞台上的开幕式集体演出" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">舞台演出</span>
+            <h3>音乐节开幕式群舞</h3>
+            <p>以欧美大屏操的强节拍动作为骨架，配合主舞台LED画面的分屏切换，完成开场三十秒的视觉引爆。团队会根据舞台纵深与灯光编程调整队形密度。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 体育馆 / 主舞台</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">128</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="corp">
+          <figure><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="企业员工在杭州欧美大屏操教练带领下进行团建律动训练" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">企业团建</span>
+            <h3>企业大屏操团建课</h3>
+            <p>面向企业年会与季度团建的能量课程。三小时完成学习、合练与成果展示，参与者在同屏舞蹈中建立协作感，适合部门融合与前期预热活动。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 酒店宴会厅 / 园区</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">96</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="city">
+          <figure><img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="杭州商圈户外大屏前的欧美大屏操快闪表演现场" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">城市快闪</span>
+            <h3>商圈快闪与大屏联动</h3>
+            <p>在杭州核心商圈完成的三至五分钟快闪。团队提前与场地方确认动线、音响与拍摄点，让路过的人群成为表演的一部分，适合新品发布与周年庆。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 商圈广场 / 中庭</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">154</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="train">
+          <figure><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=70" alt="学员在杭州欧美大屏操课堂跟随节拍进行基础动作练习" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">培训教学</span>
+            <h3>周末大屏操基础班</h3>
+            <p>为零基础学员设计的八节系列课，从核心节奏、基础步伐到完整组合。课程强调动作的可视化与呼吸控制，结课可与舞团成员同台完成一支成品。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 滨江 / 拱墅</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">212</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="stage">
+          <figure><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="杭州欧美大屏操舞团在灯光与屏幕背景下的正式舞台表演" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">舞台演出</span>
+            <h3>品牌发布会开场秀</h3>
+            <p>将产品主题色与节奏段落绑定，舞者的服装、动作与屏幕转场同步推进。适合新品亮相、影视宣传与城市文化周的整体视觉包装。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 会展中心</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">87</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="corp">
+          <figure><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=70" alt="杭州欧美大屏操团队为企业活动提供现场互动编排" width="900" height="563" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">企业团建</span>
+            <h3>年会互动串场编排</h3>
+            <p>在年会流程中插入三段短促的集体律动，配合抽奖与颁奖节奏。动作难度可调，保证管理层与一线员工都能轻松跟上，现场氛围更集中。</p>
+            <div class="card-meta">
+              <span class="time">杭州 · 会议酒店</span>
+              <button class="icon-btn liked" type="button" data-like aria-pressed="false" aria-label="赞同这个项目">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.7-9.6-8.6C.6 9 2.2 5.5 5.6 5.5c2 0 3.3 1.1 4.1 2.2.8-1.1 2.1-2.2 4.1-2.2 3.4 0 5 3.5 3.2 6.9C19.5 16.3 12 21 12 21z"/></svg>
+                <span class="like-count">73</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section id="process" class="alt" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">PROCESS</span>
+        <h2 id="processTitle">一次杭州欧美大屏操演出的落地流程</h2>
+        <p>从需求沟通到现场执行，我们把复杂编排拆成五个可控节点，每一步都有明确的交付物与时间窗口。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>需求沟通</h3><p>明确活动类型、时长、场地条件与观众规模，确认是否需要镜面大屏联动与现场教学环节。</p></div>
+        <div class="step reveal"><h3>动作设计</h3><p>按节拍拆解动作模块，输出动作分解视频与节奏标记表，确保每位成员拿到同一版本。</p></div>
+        <div class="step reveal"><h3>队形与镜头</h3><p>根据场地尺寸设计三套队形预案，并标注主摄影师机位，避免遮挡与错位。</p></div>
+        <div class="step reveal"><h3>集中合练</h3><p>杭州本地排练厅完成至少三轮合练，重点打磨整齐度、呼吸与收尾定格。</p></div>
+        <div class="step reveal"><h3>现场执行</h3><p>演出当日提前两小时到场走位，试音试光，执行结束后提供现场照片与短视频素材。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== News ===== -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">NEWS</span>
+        <h2 id="newsTitle">杭州欧美大屏操团队近期动态</h2>
+        <p>排练厅、商圈与舞台之间的来回，构成团队最近的节奏。以下是近期的活动记录与经验分享。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=1000&q=70" alt="杭州欧美大屏操舞团在钱江新城商圈完成夜间大屏联动排练" width="1000" height="625" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">活动记录</span>
+            <h3>钱江新城夜间大屏联动排练完成</h3>
+            <p>团队在钱江新城完成了一次夜间合练，重点验证大屏延迟与动作落点的偏差。通过提前采集屏幕刷新节奏，舞者在两轮试跑后将偏差压到可控范围，为后续商圈快闪提供了可直接复用的时间轴模板。</p>
+            <div class="card-meta">
+              <span class="time">2026-11-18</span>
+              <button class="icon-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=70" alt="杭州欧美大屏操基础班学员在周末课堂上进行体能训练" width="1000" height="625" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">课程分享</span>
+            <h3>基础班第三季结课：从跟不上到敢站前排</h3>
+            <p>本季基础班共有三十六名学员完成全部课程。课程把核心训练与节奏记忆分开安排，先解决体能，再叠加速度。多数人在第六节课后能够独立完成完整组合，结课演出中首次出现全员同屏的整齐定格。</p>
+            <div class="card-meta">
+              <span class="time">2026-10-29</span>
+              <button class="icon-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=70" alt="杭州欧美大屏操舞团成员在演出后台等待上场" width="1000" height="625" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">团队招募</span>
+            <h3>面向杭州招募全职与兼职舞者</h3>
+            <p>舞团正在补充新一季演出阵容，欢迎有舞蹈基础、愿意长期参与城市活动的伙伴加入。我们不要求海外经历，但看重节奏稳定度与临场配合，面试包含动作学习与队形复现两个环节。</p>
+            <div class="card-meta">
+              <span class="time">2026-10-12</span>
+              <button class="icon-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <figure><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1000&q=70" alt="欧美大屏操舞台灯光与观众席的现场氛围" width="1000" height="625" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tag">行业观察</span>
+            <h3>大屏为什么改变了群体舞蹈的观看方式</h3>
+            <p>当群体动作被放大到屏幕，观众的关注点会从个人技巧转向整体秩序。杭州欧美大屏操舞团因此在编排中刻意增加横向与纵向的对齐设计，让屏幕的裁切不破坏动作完整性，也让现场观众更容易捕捉节拍。</p>
+            <div class="card-meta">
+              <span class="time">2026-09-26</span>
+              <button class="icon-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonial ===== -->
+  <section class="alt" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="quote-block reveal">
+        <h2 id="voiceTitle" style="color:#fff;font-size:1.35rem;margin-bottom:1rem;">合作方评价</h2>
+        <blockquote>“我们原本担心员工跟不上动作，杭州欧美大屏操团队把课程拆得很细，中途还加了两次休息节奏。结果年会现场几乎所有人在最后一个定格都站到了同一拍，这是最超出预期的地方。”</blockquote>
+        <cite>—— 杭州某科技企业 行政负责人</cite>
+        <div style="margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:.6rem">
+          <button class="btn btn-primary" type="button" data-copy>复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareMid">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于杭州欧美大屏操的常见问题</h2>
+        <p>以下是客户与学员询问最多的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>零基础可以参加杭州欧美大屏操的培训吗？</summary>
+          <div class="answer">可以。基础班按零基础设计，前两节课专注节奏听觉与基础步伐，不要求柔韧度与力量基础。只要能够完成常规步行与简单跳步，就能跟上课程进度。</div>
+        </details>
+        <details>
+          <summary>演出需要提前多久预约？</summary>
+          <div class="answer">常规商业演出建议提前三到四周预约，包含动作定制与多轮合练。若为商圈快闪或大型发布会，建议提前六周以上，以便完成场地勘察与屏幕联调测试。</div>
+        </details>
+        <details>
+          <summary>团队可以到杭州以外城市演出吗？</summary>
+          <div class="answer">可以，我们在浙江范围内均可承接，外地演出按实际交通与住宿另行核算。杭州本地演出通常两小时内即可完成进场与走位准备。</div>
+        </details>
+        <details>
+          <summary>现场音响或大屏出现延迟怎么办？</summary>
+          <div class="answer">团队在合练阶段会进行延迟预演，并准备两套节拍备用方案。现场由专人监听主扩声，若出现明显延迟会立即切换到备用音频通道，保证动作与声音同步。</div>
+        </details>
+        <details>
+          <summary>如何报名加入舞团？</summary>
+          <div class="answer">通过页面下方的加入表单提交基本信息即可，我们会在一周内联系安排面试。面试包含即兴节奏测试、动作学习与队形复现三项，全程约四十分钟。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Join ===== -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">JOIN</span>
+        <h2 id="joinTitle">预约演出培训或报名加入杭州欧美大屏操</h2>
+        <p>填写以下信息，我们会根据你的需求安排对接。企业客户请注明活动类型与预计人数，个人报名请注明意向班次。</p>
+      </div>
+      <form class="contact-card reveal" id="joinForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">姓名或公司名称</label>
+            <input id="name" name="name" type="text" placeholder="例如：李女士 / 杭州某科技公司" required>
+          </div>
+          <div class="field">
+            <label for="contact">联系方式</label>
+            <input id="contact" name="contact" type="text" placeholder="手机号或邮箱" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="type">需求类型</label>
+            <select id="type" name="type">
+              <option value="演出">商业演出预约</option>
+              <option value="团建">企业团建课程</option>
+              <option value="培训">个人培训报名</option>
+              <option value="舞者">舞者招募报名</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="area">所在区域</label>
+            <input id="area" name="area" type="text" placeholder="例如：杭州西湖区">
+          </div>
+        </div>
+        <div class="field">
+          <label for="msg">补充说明</label>
+          <textarea id="msg" name="msg" rows="3" placeholder="活动时间、场地条件、预计人数或你关心的问题"></textarea>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <button class="btn btn-ghost" type="reset">重新填写</button>
+          <span class="form-note">提交后我们将在工作日 24 小时内回复。</span>
+        </div>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>杭州欧美大屏操</h4>
+        <p style="font-size:.9rem;color:#9db1d1">以欧美大屏操演出编排为核心的杭州本地舞团，提供舞台演出、企业团建、城市快闪与系统培训，服务杭州及浙江周边城市。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#programs">演出项目</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#news">团队动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#programs">欧美大屏操舞台演出</a></li>
+          <li><a href="#programs">企业团建课程</a></li>
+          <li><a href="#programs">商圈大屏快闪</a></li>
+          <li><a href="#programs">基础培训课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与咨询</h4>
+        <ul>
+          <li><a href="#join">预约演出与培训</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#join">舞者招募入口</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 杭州欧美大屏操 舞团 · 保留所有权利</span>
+      <span>杭州 · 舞台演出 · 企业团建 · 大屏联动 · 系统培训</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"杭州欧美大屏操",
+      "alternateName":"杭州欧美大屏操舞团",
+      "description":"杭州本地以欧美大屏操演出编排为核心的职业团队，提供舞台演出、企业团建、城市快闪与培训课程。",
+      "areaServed":{"@type":"City","name":"杭州"},
+      "url":"https://example.com/hangzhou-omdp",
+      "sameAs":["https://example.com/hangzhou-omdp"],
+      "knowsAbout":["欧美大屏操","欧美大屏操演出","欧美大屏操培训"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"杭州欧美大屏操",
+      "url":"https://example.com/hangzhou-omdp",
+      "inLanguage":"zh-CN",
+      "description":"杭州欧美大屏操舞团官网，介绍欧美大屏操演出、培训、企业团建与舞者招募信息。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/hangzhou-omdp?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"零基础可以参加杭州欧美大屏操的培训吗？","acceptedAnswer":{"@type":"Answer","text":"可以。基础班按零基础设计，前两节课专注节奏听觉与基础步伐，不要求柔韧度与力量基础。"}},
+        {"@type":"Question","name":"演出需要提前多久预约？","acceptedAnswer":{"@type":"Answer","text":"常规商业演出建议提前三到四周预约，大型发布会建议提前六周以上以完成场地勘察与屏幕联调。"}},
+        {"@type":"Question","name":"团队可以到杭州以外城市演出吗？","acceptedAnswer":{"@type":"Answer","text":"可以，浙江范围内均可承接，外地演出按实际交通与住宿另行核算。"}},
+        {"@type":"Question","name":"现场音响或大屏出现延迟怎么办？","acceptedAnswer":{"@type":"Answer","text":"团队在合练阶段会进行延迟预演，并准备两套节拍备用方案，现场由专人监听主扩声并及时切换通道。"}},
+        {"@type":"Question","name":"如何报名加入舞团？","acceptedAnswer":{"@type":"Answer","text":"通过页面加入表单提交基本信息即可，我们会在两周内联系安排面试，面试约四十分钟。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast helper */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav toggle */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Program filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#programGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      toast('已筛选 ' + shown + ' 个项目');
+    });
+  });
+
+  /* Like toggles */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = num - 1;
+        toast('已取消赞同');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = num + 1;
+        toast('感谢你的赞同');
+      }
+    });
+  });
+
+  /* Favorite toggles */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '收藏' : '已收藏';
+      toast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* Copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', copyLink);
+  });
+
+  /* Share buttons */
+  function share(){
+    var data = {
+      title: document.title,
+      text: '杭州欧美大屏操舞团 · 演出与培训',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('分享成功'); }).catch(function(){});
+    }else{
+      copyLink();
+      toast('已复制链接，可粘贴分享给好友');
+    }
+  }
+  document.getElementById('shareTop').addEventListener('click', share);
+  document.getElementById('shareMid').addEventListener('click', share);
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Form submit */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var contact = form.contact.value.trim();
+    if(!name || !contact){
+      formMsg.textContent = '请填写姓名或公司名称以及联系方式。';
+      formMsg.style.background = '#fff1f0';
+      formMsg.style.color = '#a8071a';
+      formMsg.style.borderColor = '#ffccc7';
+      formMsg.classList.add('show');
+      return;
+    }
+    formMsg.textContent = '提交成功！我们已收到你的「' + form.type.value + '」需求，将在工作日 24 小时内与你联系。';
+    formMsg.style.background = '';
+    formMsg.style.color = '';
+    formMsg.style.borderColor = '';
+    formMsg.classList.add('show');
+    form.reset();
+    toast('需求已提交');
+  });
+  form.addEventListener('reset', function(){
+    formMsg.classList.remove('show');
+  });
+
+  /* Reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+                </html>
